@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "An explicit inverse fin-efficiency formula, accurate to 5e-7"
+type: dataset
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+    affiliation: "Independent"
+doi: "10.5281/zenodo.25612111"
+url: "https://doi.org/10.5281/zenodo.25612111"
+repository-code: "https://github.com/moshe48372/fin-efficiency-inverse"
+license: CC-BY-4.0
+version: "1.0"
+date-released: "2026-12-24"
+keywords:
+  - fin efficiency
+  - extended surface
+  - heat sink
+  - inverse function
+  - rational approximation
+  - heat transfer
